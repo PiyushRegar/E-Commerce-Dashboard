@@ -1,0 +1,39 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Light Mode */
+    --color-background: #F3F4F6;
+    --color-surface: #FFFFFF;
+    --color-text-primary: #111827;
+    --color-text-secondary: #6B7280;
+    --color-border: #E5E7EB;
+
+    /* Shared Theme Tokens */
+    --color-royal-start: #6366f1; /* Indigo */
+    --color-royal-end: #a855f7; /* Purple */
+    --color-accent-orange: #F59E0B;
+    --color-accent-pink: #EC4899;
+    --color-trend-up: #14B8A6; /* Teal */
+    --color-trend-up-bg: rgba(20, 184, 166, 0.1);
+    --color-trend-down: #F43F5E; /* Rose */
+    --color-trend-down-bg: rgba(244, 63, 94, 0.1);
+  }
+
+  .dark {
+    /* Dark Mode (from screenshot) */
+    --color-background: #0B0914; /* Deep purple-black */
+    --color-surface: #151322; /* Card background */
+    --color-text-primary: #F9FAFB;
+    --color-text-secondary: #9CA3AF;
+    --color-border: #2D2A3E;
+  }
+}
+
+@layer base {
+  body {
+    @apply bg-[var(--color-background)] text-[var(--color-text-primary)] antialiased;
+  }
+}
